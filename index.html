@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Manisha</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&family=Pacifico&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-heart">❤️</div>
+    <div class="loader-text">Preparing Your Surprise...</div>
+  </div>
+
+  <!-- Background Stars -->
+  <div class="stars">
+    <span style="top:10%; left:20%;"></span>
+    <span style="top:25%; left:70%;"></span>
+    <span style="top:40%; left:50%;"></span>
+    <span style="top:60%; left:80%;"></span>
+    <span style="top:75%; left:30%;"></span>
+  </div>
+
+  <!-- Balloons -->
+  <div class="balloon-container">
+    <img src="balloon.png" class="balloon" alt="">
+    <img src="balloon.png" class="balloon" alt="">
+    <img src="balloon.png" class="balloon" alt="">
+    <img src="balloon.png" class="balloon" alt="">
+    <img src="balloon.png" class="balloon" alt="">
+  </div>
+
+  <!-- Rose Petals -->
+  <div class="petals">
+    <span>🌹</span>
+    <span>🌹</span>
+    <span>🌹</span>
+    <span>🌹</span>
+    <span>🌹</span>
+  </div>
+
+  <!-- Countdown Section -->
+  <section id="countdown-section" class="active-section">
+    <div class="overlay">
+      <h1 class="main-title floating-name">A Surprise Is Waiting For You</h1>
+      <div id="countdown">10</div>
+    </div>
+  </section>
+
+  <!-- Birthday Section -->
+  <section id="birthday-section">
+    <div class="overlay">
+      <h1 class="birthday-text glow-text">Happy Birthday Manisha</h1>
+      <p class="subtitle typewriter">
+        Today is all about you.
+      </p>
+      <button onclick="showSection('letter-section')">Open Letter</button>
+    </div>
+  </section>
+
+  <!-- Letter Section -->
+  <section id="letter-section">
+    <div class="overlay card">
+      <h2 class="section-font">Letter For You</h2>
+      <p class="typewriter">
+        Thank you for always being kind, supportive and amazing.
+        I hope this year brings you happiness, success and endless smiles.
+      </p>
+      <button onclick="showSection('gallery-section')">Next</button>
+    </div>
+  </section>
+
+  <!-- Photo Section -->
+  <section id="gallery-section">
+    <div class="overlay">
+      <h2 class="section-font">Photo</h2>
+
+      <div class="gallery">
+        <img src="photo1.jpg" class="photo-border" alt="">
+        <img src="photo2.jpg" class="photo-border" alt="">
+        <img src="photo3.jpg" class="photo-border" alt="">
+      </div>
+
+      <button onclick="showSection('special-section')">Next</button>
+    </div>
+  </section>
+
+  <!-- Special Section -->
+  <section id="special-section">
+    <div class="overlay">
+      <h2 class="section-font">Special For You</h2>
+
+      <div class="memory-container">
+
+        <div class="memory-card card">
+          <h3 class="card-font">Photo</h3>
+          <img src="photo1.jpg" class="photo-border special-photo" alt="">
+        </div>
+
+        <div class="memory-card card">
+          <h3 class="card-font">Video</h3>
+
+          <div class="video-gallery">
+            <video controls>
+              <source src="video1.mp4" type="video/mp4">
+            </video>
+
+            <video controls>
+              <source src="video2.mp4" type="video/mp4">
+            </video>
+
+            <video controls>
+              <source src="video3.mp4" type="video/mp4">
+            </video>
+
+            <video controls>
+              <source src="video4.mp4" type="video/mp4">
+            </video>
+
+            <video controls>
+              <source src="video5.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+
+        <div class="memory-card card">
+          <h3 class="card-font">Song</h3>
+          <audio controls>
+            <source src="song.mp3" type="audio/mp3">
+          </audio>
+        </div>
+
+        <div class="memory-card card">
+          <h3 class="card-font">Letter</h3>
+          <button onclick="showSecretLetter()">Open Letter</button>
+          <p id="secret-letter"></p>
+        </div>
+
+      </div>
+
+      <button onclick="showSection('gift-section')">Next</button>
+    </div>
+  </section>
+
+  <!-- Gift Section -->
+  <section id="gift-section">
+    <div class="overlay">
+      <h2 class="section-font">Gift Boxes</h2>
+
+      <div class="gift-container">
+
+        <div class="gift-card">
+          <div class="gift-inner">
+            <div class="gift-front card">🎁</div>
+            <div class="gift-back card">You always make everyone smile.</div>
+          </div>
+        </div>
+
+        <div class="gift-card">
+          <div class="gift-inner">
+            <div class="gift-front card">🎁</div>
+            <div class="gift-back card">Stay happy always.</div>
+          </div>
+        </div>
+
+        <div class="gift-card">
+          <div class="gift-inner">
+            <div class="gift-front card">🎁</div>
+            <div class="gift-back card">Wishing you success in everything.</div>
+          </div>
+        </div>
+
+      </div>
+
+      <button onclick="showSection('cake-section')">Cake Time</button>
+    </div>
+  </section>
+
+  <!-- Cake Section -->
+  <section id="cake-section">
+    <div class="overlay">
+      <h2 class="section-font">Birthday Cake</h2>
+
+      <div class="flame"></div>
+
+      <img src="cake.png" class="cake" alt="Cake">
+
+      <button onclick="showSection('final-section')">Blow Candle</button>
+    </div>
+  </section>
+
+  <!-- Final Section -->
+  <section id="final-section">
+    <div class="overlay">
+      <h1 class="final-font glow-text">Once Again...</h1>
+      <h2 class="birthday-font">Happy Birthday Manisha</h2>
+
+      <p class="thankyou-font">
+        Thank You <br>
+        I hope this year brings you happiness, success and endless smiles.
+      </p>
+    </div>
+  </section>
+
+  <!-- Click Sound -->
+  <audio id="click-sound" src="click.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
